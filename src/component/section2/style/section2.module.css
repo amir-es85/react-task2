@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parrent{
+    display: flex;
+    justify-content: center;
+   
+    gap: 50px;
+    margin-top: 100px;
+}
+.section{
+    margin-top: 200px;
+}
+.title{
+    font-size: 58px;
+    color: #1A1A1A;
+    text-align: center;
+
+}
+.caption{
+    margin-top: 20px;
+    font-size: 20px;
+    color: #333333;
+    text-align: center;
+    line-height: 150%;
+}
